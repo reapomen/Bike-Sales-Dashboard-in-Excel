@@ -28,7 +28,7 @@ Partial High School
 Users can select one or multiple values per filter to refine the analysis.
 
 2. Visualizations
-📊 1. Average Income per Purchase
+   1. Average Income per Purchase
 
 Metric: Average income
 Breakdown: Gender × Purchased Bike (Yes/No)
